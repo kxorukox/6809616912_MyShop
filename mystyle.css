@@ -47,9 +47,22 @@ footer {
     letter-spacing: 200px;
 }
 
+.roop2{
+    text-align: center;
+}
+
 .raka1{
     margin-left: 585px;
     word-spacing: 540px;
+}
+
+.raka2{
+    margin-left: 555px;
+    word-spacing: 480px;
+}
+
+.raka3{
+    text-align: center;
 }
 
 #video{

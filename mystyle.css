@@ -1,0 +1,57 @@
+body {
+  font-family: Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #fdfdfd;
+  color: #333;
+}
+
+header {
+  background: #362d37;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+#about{
+    text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+h2 {
+  color: #e63946;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+#moo{
+    text-align: center;
+}
+
+.roop1{
+    margin-left: 420px;
+    letter-spacing: 200px;
+}
+
+.raka1{
+    margin-left: 550px;
+    word-spacing: 480px;
+}
+
+#video{
+  text-align: center;
+}
